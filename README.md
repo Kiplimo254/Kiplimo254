@@ -12,6 +12,7 @@ I design, build, and maintain scalable web applications, business systems, and s
 * **E-Commerce Platforms:** Custom and multivendor online storefronts with payment gateway integrations.
 * **ERP Systems:** Integrated enterprise platforms to streamline operations, workflows, and resource planning.
 * **Content Management Systems (CMS):** Dynamic content administration for seamless publishing and updates.
+* **Bug fixing of existing systems.
 
 ---
 
@@ -45,3 +46,5 @@ I design, build, and maintain scalable web applications, business systems, and s
 | **X / Twitter** | [@chirchirVicky](https://x.com/chirchirVicky) |
 
 > *"Building reliable digital products and keeping systems secure."*
+
+### 2027
