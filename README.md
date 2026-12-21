@@ -41,10 +41,10 @@ I design, build, and maintain scalable web applications, business systems, and s
 
 | Platform | Link |
 | :--- | :--- |
-| **Portfolio** | [portfolio-swart-zeta-45.vercel.app](https://kiplimolabs.vercel.app/) |
+| **Portfolio** | [kiplimolabs.vercel.app](https://kiplimolabs.vercel.app/) |
 | **LinkedIn** | [in/victor-kiplimo-21342424a](https://www.linkedin.com/in/victor-kiplimo-21342424a/) |
 | **X / Twitter** | [@chirchirVicky](https://x.com/chirchirVicky) |
 
 > *"Building reliable digital products and keeping systems secure."*
 
-### 2027
+### 2027 kiplimolabs
